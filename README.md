@@ -9,8 +9,7 @@
 
 ## 🎮 在线试玩
 
-<!-- 开通 GitHub Pages 后,把下面这行换成你的在线地址 -->
-**待开通:** https://`<你的用户名>`.github.io/minecraft-survivor/ (仓库 Settings → Pages → Deploy from a branch → `main` / `/`)
+👉 **https://artlatte.github.io/block-survivor/** (GitHub Pages 托管)
 
 本地直接玩:下载 [index.html](index.html) 双击即可,或 `node serve.js` 后访问 `http://127.0.0.1:8099/`。
 
