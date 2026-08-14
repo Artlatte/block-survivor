@@ -19,9 +19,9 @@
 
 | | |
 |---|---|
-| ![主菜单](screenshots/title.png) | ![战斗场面](screenshots/gameplay.png) |
-| ![夜晚与光照](screenshots/night.png) | ![恶魂 BOSS 战](screenshots/boss.png) |
-| ![升级三选一](screenshots/levelup.png) | ![结算统计](screenshots/stats.png) |
+| ![主菜单](https://artlatte.github.io/block-survivor/screenshots/title.png) | ![战斗场面](https://artlatte.github.io/block-survivor/screenshots/gameplay.png) |
+| ![夜晚与光照](https://artlatte.github.io/block-survivor/screenshots/night.png) | ![恶魂 BOSS 战](https://artlatte.github.io/block-survivor/screenshots/boss.png) |
+| ![升级三选一](https://artlatte.github.io/block-survivor/screenshots/levelup.png) | ![结算统计](https://artlatte.github.io/block-survivor/screenshots/stats.png) |
 
 ---
 
